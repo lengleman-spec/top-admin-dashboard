@@ -14,10 +14,17 @@
   min-height: 100vh;
 }
 
+/* ---------- HEADER ---------- */
+
 .header {
   grid-area: header;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
 }
 
+.header-left {
+  background-color: lightblue;
+}
 /* ---------- SIDEBAR ---------- */
 
 .sidebar {
