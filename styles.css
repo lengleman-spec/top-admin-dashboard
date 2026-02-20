@@ -18,8 +18,24 @@
   grid-area: header;
 }
 
+/* ---------- SIDEBAR ---------- */
+
 .sidebar {
   grid-area: sidebar;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  padding: 20px;
+}
+
+.links-container {
+  display: grid;
+  gap: 15px;
+}
+
+ul {
+  list-style-type: none;
+  display: grid;
+  gap: 10px;
 }
 
 .main {
