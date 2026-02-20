@@ -25,6 +25,19 @@
 .header-left {
   background-color: lightblue;
 }
+
+.greeting {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-rows: auto auto;
+  column-gap: 10px;
+}
+
+.greeting i {
+  grid-row: 1 / span 2;
+  font-size: 2rem;
+  align-self: center;
+}
 /* ---------- SIDEBAR ---------- */
 
 .sidebar {
