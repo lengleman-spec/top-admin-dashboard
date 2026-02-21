@@ -140,3 +140,9 @@ li a {
 .main {
   grid-area: main;
 }
+
+.main .card {
+  background-color: lightblue;
+  border: 1px solid black;
+  padding: 1rem;
+}
