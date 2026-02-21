@@ -143,6 +143,7 @@ li a {
   grid-template-columns: 3fr 1fr;
   gap: 25px;
   padding: 25px;
+  background-color: #e5e7eb;
 }
 
 /* Left Side */
@@ -159,8 +160,6 @@ li a {
 .card {
   background: white;
   border-left: 6px solid orange;
-  border-top: 2px solid black;
-  border-bottom: 2px solid black;
   border-radius: 10px;
   padding: 20px;
 }
@@ -179,4 +178,11 @@ li a {
   background-color: white;
   padding: 15px;
   border-radius: 8px;
+}
+
+.line {
+  height: 2px;
+  width: 80%;
+  background-color: black;
+  margin: 10px auto;
 }
